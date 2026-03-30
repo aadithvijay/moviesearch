@@ -1,0 +1,96 @@
+.movie-bg {
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+  background-size: cover;
+  background-position: center;
+}
+
+.movie-overlay {
+  min-height: 100vh;
+  backdrop-filter: blur(12px);
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.movie-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1000px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.movie-poster img {
+  width: 280px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.movie-poster img:hover {
+  transform: scale(1.05);
+}
+
+.movie-details {
+  flex: 1;
+}
+
+.movie-details h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.movie-details p {
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.movie-details .plot {
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+.btn-grad {
+  background-image: linear-gradient(to right, #02aab0, #00cdac);
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+  font-weight: 500;
+}
+
+.btn-grad:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.btn-outline {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .movie-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .movie-poster img {
+    width: 200px;
+  }
+}
